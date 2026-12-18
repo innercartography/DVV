@@ -31,3 +31,7 @@ assets-source/**/*.splat
 assets-source/**/*.glb
 assets-source/**/*.mp4
 assets-source/**/*.mov
+
+# Separate repos living inside this folder
+Event Lens/
+dvv-constellation-explorer/

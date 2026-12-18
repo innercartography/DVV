@@ -1,0 +1,198 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-03-18",
+  "totalLocations": 15,
+  "totalSlots": 45,
+  "buildings": {
+    "hotel-california": {
+      "name": "Hotel California Dunsmuir",
+      "locations": [
+        {
+          "id": "exterior",
+          "folder": "location-01_exterior",
+          "name": "Exterior",
+          "order": 1,
+          "phases": {
+            "past":    { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "present": { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "future":  { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" }
+          }
+        },
+        {
+          "id": "lobby",
+          "folder": "location-02_lobby",
+          "name": "Lobby",
+          "order": 2,
+          "phases": {
+            "past":    { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "present": { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "future":  { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" }
+          }
+        },
+        {
+          "id": "guest-floor",
+          "folder": "location-03_guest-floor",
+          "name": "Guest Floor",
+          "order": 3,
+          "phases": {
+            "past":    { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "present": { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "future":  { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" }
+          }
+        },
+        {
+          "id": "rooftop",
+          "folder": "location-04_rooftop",
+          "name": "Rooftop",
+          "order": 4,
+          "phases": {
+            "past":    { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "present": { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "future":  { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" }
+          }
+        }
+      ]
+    },
+    "california-theatre": {
+      "name": "Historic California Theatre",
+      "locations": [
+        {
+          "id": "exterior",
+          "folder": "location-01_exterior",
+          "name": "Exterior",
+          "order": 1,
+          "phases": {
+            "past":    { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "present": { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "future":  { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" }
+          }
+        },
+        {
+          "id": "auditorium",
+          "folder": "location-02_auditorium",
+          "name": "Auditorium",
+          "order": 2,
+          "phases": {
+            "past":    { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "present": { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "future":  { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" }
+          }
+        },
+        {
+          "id": "stage",
+          "folder": "location-03_stage",
+          "name": "Stage",
+          "order": 3,
+          "phases": {
+            "past":    { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "present": { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "future":  { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" }
+          }
+        },
+        {
+          "id": "balcony",
+          "folder": "location-04_balcony",
+          "name": "Balcony",
+          "order": 4,
+          "phases": {
+            "past":    { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "present": { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "future":  { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" }
+          }
+        }
+      ]
+    },
+    "theatre-annex": {
+      "name": "Theatre Annex Building",
+      "locations": [
+        {
+          "id": "exterior",
+          "folder": "location-01_exterior",
+          "name": "Exterior",
+          "order": 1,
+          "phases": {
+            "past":    { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "present": { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "future":  { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" }
+          }
+        },
+        {
+          "id": "gallery-space",
+          "folder": "location-02_gallery-space",
+          "name": "Gallery Space",
+          "order": 2,
+          "phases": {
+            "past":    { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "present": { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "future":  { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" }
+          }
+        },
+        {
+          "id": "upper-floor",
+          "folder": "location-03_upper-floor",
+          "name": "Upper Floor",
+          "order": 3,
+          "phases": {
+            "past":    { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "present": { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "future":  { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" }
+          }
+        }
+      ]
+    },
+    "castle-rock-inn": {
+      "name": "Castle Rock Inn",
+      "locations": [
+        {
+          "id": "exterior",
+          "folder": "location-01_exterior",
+          "name": "Exterior",
+          "order": 1,
+          "phases": {
+            "past":    { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "present": { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "future":  { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" }
+          }
+        },
+        {
+          "id": "main-room",
+          "folder": "location-02_main-room",
+          "name": "Main Room",
+          "order": 2,
+          "phases": {
+            "past":    { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "present": { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "future":  { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" }
+          }
+        },
+        {
+          "id": "kitchen",
+          "folder": "location-03_kitchen",
+          "name": "Kitchen",
+          "order": 3,
+          "phases": {
+            "past":    { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "present": { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "future":  { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" }
+          }
+        }
+      ]
+    },
+    "energy-station": {
+      "name": "Dunsmuir Energy Station",
+      "locations": [
+        {
+          "id": "exterior",
+          "folder": "location-01_exterior",
+          "name": "Exterior",
+          "order": 1,
+          "phases": {
+            "past":    { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "present": { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" },
+            "future":  { "sourceCount": 0, "marble": "not-started", "splat": "not-started", "ready": false, "notes": "" }
+          }
+        }
+      ]
+    }
+  }
+}
